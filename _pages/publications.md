@@ -16,6 +16,8 @@ author_profile: true
 {% endfor %}
 
 ## Selected Work
+1. Gou, L.\*, W. J. Likos, and Z. Wang. 2026. SC-DION: A Solver-Consistent Deep Inverse Operator Network for Self-Supervised Constitutive Inversion in Frozen Soils, *Journal of Geophysical Research: Machine Learning and
+Computation*, Accepted
 1. Gou, L.\*, W. J. Likos, Z. Wang, and N. Lu. 2027. A Cryosuction-Based Framework for Frost Heave Analysis in Frozen Ground. *Journal of Engineering Mechanics*. Accepted.
 1. Gou, L., W. J. Likos\*, Z. Wang, and N. Lu. 2027. [Origin, General Definition, and Implications of Cryosuction in Frozen Soil](https://ascelibrary.org/doi/full/10.1061/JGGEFK.GTENG-15318). *Journal of Geotechnical and Geoenvironmental Engineering*. 153(1).
 2. Gou, L.\*, and W. J. Likos. 2026. [δHT4P: A Differentiable Physical Modeling Framework for Thermal Evolution of
